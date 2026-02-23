@@ -1,0 +1,21 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-6">
+      <h1 class="mb-4">Stupid Coaching</h1>
+
+      <div class="card mb-3">
+        <div class="card-body">
+          <p><strong>You:</strong> <%= @question %></p>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="card-body">
+          <p><strong>Coach:</strong> <%= @answer %></p>
+        </div>
+      </div>
+
+      <%= link_to "Ask another question", ask_path, class: "btn btn-secondary" %>
+    </div>
+  </div>
+</div>
